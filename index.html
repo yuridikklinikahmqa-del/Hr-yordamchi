@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HR Yordamchi</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- KIRISH -->
+<div id="login" class="pad">
+  <div class="card">
+    <div class="band"></div>
+    <form class="body" id="loginForm" autocomplete="off">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px">
+        <div class="brand"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M15 1 29 15 15 29 1 15Z" fill="#1F7A4D"/><path d="M15 8 22 15 15 22 8 15Z" fill="#F2B705"/></svg><span>HR Yordamchi</span></div>
+        <div class="seg" role="group" aria-label="Til / Язык">
+          <button type="button" data-lang="uz" aria-pressed="true">UZ</button>
+          <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+        </div>
+      </div>
+      <h1 data-i="welcome">Xush kelibsiz</h1>
+      <p class="lead" data-i="lead"></p>
+      <div class="photo">
+        <div class="ava" id="loginAva" aria-hidden="true">?</div>
+        <div style="display:grid;gap:6px">
+          <button type="button" class="btn ghost sm" id="pickPhoto" data-i="addPhoto">Rasm qo'shish</button>
+          <span style="font-size:.82rem;color:var(--muted)" data-i="photoHint"></span>
+        </div>
+        <input type="file" id="photoFile" accept="image/*">
+      </div>
+      <div class="two">
+        <label class="field"><span data-i="first">Ism</span><input type="text" id="first" maxlength="40" autocomplete="given-name"></label>
+        <label class="field"><span data-i="last">Familiya</span><input type="text" id="last" maxlength="40" autocomplete="family-name"></label>
+      </div>
+      <p class="err" id="loginErr" role="alert"></p>
+      <button class="btn" type="submit" data-i="enter">Kirish</button>
+    </form>
+  </div>
+</div>
+
+<!-- ILOVA -->
+<div id="app" hidden>
+  <div class="band"></div>
+  <header class="top">
+    <div class="in pad">
+      <div class="ava" id="meAva"></div>
+      <div class="who"><b id="meName"></b><span data-i="role"></span></div>
+      <div class="seg" role="group" aria-label="Til / Язык">
+        <button type="button" data-lang="uz" aria-pressed="true">UZ</button>
+        <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+      </div>
+      <button class="btn ghost sm" id="openUpload" data-i="upload">Ma'lumot yuklash</button>
+      <button class="btn ghost sm" id="logout" data-i="logout">Chiqish</button>
+    </div>
+  </header>
+  <div class="main">
+    <aside id="side" aria-label="Mavzular"></aside>
+    <section class="chat">
+      <div id="msgs" class="pad" aria-live="polite"></div>
+      <div class="pad">
+        <div class="chips" id="chips"></div>
+        <form class="composer" id="composer" autocomplete="off">
+          <input id="q" type="text" data-ph="placeholder" aria-label="Savol">
+          <button class="btn" type="submit" data-i="send">Yuborish</button>
+        </form>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- MA'LUMOT YUKLASH -->
+<div id="modal" hidden>
+  <div class="card" role="dialog" aria-modal="true" aria-labelledby="mt">
+    <div class="band"></div>
+    <div class="body">
+      <h1 id="mt" style="font-size:1.5rem" data-i="uploadTitle"></h1>
+      <p class="lead" data-i="uploadLead" style="margin:0;color:var(--muted)"></p>
+      <input type="file" id="dataFile" accept=".json,.csv,application/json,text/csv">
+      <button class="btn ghost" id="pickData" data-i="chooseFile"></button>
+      <div class="radios">
+        <label><input type="radio" name="mode" value="replace" checked> <span data-i="replace"></span></label>
+        <label><input type="radio" name="mode" value="add"> <span data-i="add"></span></label>
+      </div>
+      <p class="ok" id="upMsg" role="status"></p>
+      <p class="err" id="upErr" role="alert"></p>
+      <details>
+        <summary data-i="format"></summary>
+        <p style="margin:8px 0 0;font-size:.9rem;color:var(--muted)" data-i="formatHelp"></p>
+        <pre class="code" id="sample"></pre>
+        <button class="btn ghost sm" id="copySample" style="margin-top:8px" data-i="copy"></button>
+      </details>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <button class="btn" id="closeUpload" data-i="close"></button>
+        <button class="btn ghost" id="resetData" data-i="reset"></button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+{
+  "categories": [
+    {
+      "title": "🏖 Ta'til",
+      "items": [
+        {
+          "q": "Yillik mehnat ta'tili necha kun?",
+          "a": "Yillik asosiy ta'til muddati Mehnat kodeksi va kompaniyaning ichki qoidalari bilan belgilanadi. Namuna: [21] kalendar kun.\nQo'shimcha ta'til (staj, zararli sharoit va h.k.) alohida hisoblanadi.\n\n⚠️ Bu matnni kompaniyangiz qoidalariga moslab tahrirlang.",
+          "kw": ["ta'til necha", "necha kun ta'til", "yillik ta'til", "mehnat ta'tili", "ta'til muddati", "dam olish kuni"]
+        },
+        {
+          "q": "Ta'tilga qanday chiqaman?",
+          "a": "1. Ta'til arizasini yozing (namuna: 'Ariza va hujjat namunalari' bo'limida).\n2. Bevosita rahbaringizga imzolating.\n3. Ta'til boshlanishidan kamida [14] kun oldin HR bo'limiga topshiring.\n4. HR buyruq chiqaradi va sizni xabardor qiladi.",
+          "kw": ["ta'tilga chiq", "ta'til so'ra", "ta'til olish", "ta'til ariza", "ta'til rasmiylashtir", "ta'tilga ketish"]
+        },
+        {
+          "q": "Ta'til pulim qachon to'lanadi?",
+          "a": "Ta'til puli ta'til boshlanishidan [3] ish kun oldin to'lanadi. Summasi so'nggi 12 oylik o'rtacha ish haqiga qarab hisoblanadi.",
+          "kw": ["ta'til puli", "ta'til haqi", "ta'til pul", "ta'tilik"]
+        },
+        {
+          "q": "Ish haqi saqlanmaydigan ta'til olsam bo'ladimi?",
+          "a": "Ha, shaxsiy sabablarga ko'ra ish haqi saqlanmaydigan ta'til berilishi mumkin. Muddat va shartlar rahbar bilan kelishiladi. Ariza HR bo'limiga topshiriladi.",
+          "kw": ["haq to'lanmaydigan", "saqlanmaydigan", "o'z hisobidan", "pulsiz ta'til"]
+        }
+      ]
+    },
+    {
+      "title": "💰 Ish haqi",
+      "items": [
+        {
+          "q": "Ish haqi qachon to'lanadi?",
+          "a": "Ish haqi oyiga [ikki marta]: avans har oyning [15]-sanasigacha, qolgan qismi keyingi oyning [5]-sanasigacha to'lanadi. Dam olish kuniga to'g'ri kelsa, undan oldingi ish kunida to'lanadi.\n\n⚠️ O'z kompaniyangiz jadvaliga moslang.",
+          "kw": ["ish haqi qachon", "oylik qachon", "maosh qachon", "avans", "to'lov sanasi", "oylik tushadi"]
+        },
+        {
+          "q": "Ish haqi to'g'risidagi ma'lumotnomani qanday olaman?",
+          "a": "Ish haqi/ish joyidan ma'lumotnoma uchun ariza yozing (namuna bor) va HR bo'limiga bering. Tayyorlash muddati: [3] ish kuni.",
+          "kw": ["ma'lumotnoma", "spravka", "daromad haqida", "ish joyidan", "bankka"]
+        },
+        {
+          "q": "Ish haqimdan nima ushlanadi?",
+          "a": "Qonunchilikka ko'ra daromad solig'i va majburiy ajratmalar ushlanadi. Aliment, kredit va boshqa ushlanmalar bo'lsa, ular ham hisobga olinadi. Batafsil hisob-kitobni buxgalteriyadan so'rashingiz mumkin.",
+          "kw": ["ushlanadi", "soliq", "ushlanma", "daromad solig'i", "nima uchun kam"]
+        },
+        {
+          "q": "Ish haqi hisob varaqasini (rasshifrovka) qayerdan olaman?",
+          "a": "Hisob varaqasini buxgalteriyadan so'rang: [buxgalteriya email/telefon]. Odatda so'rov kuni yoki ertasiga beriladi.",
+          "kw": ["hisob varaq", "rasshifrovka", "oylik tarkibi", "varaqa"]
+        }
+      ]
+    },
+    {
+      "title": "📁 Hujjat topshirish",
+      "items": [
+        {
+          "q": "Ishga qabul qilish uchun qanday hujjatlar kerak?",
+          "a": "Odatda quyidagilar talab qilinadi:\n• Pasport (yoki ID karta) nusxasi\n• JSHSHIR (PINFL)\n• Diplom/ta'lim hujjatlari nusxasi\n• Mehnat daftarchasi (mavjud bo'lsa) yoki mehnat faoliyati ma'lumoti\n• 3x4 rasm [2] dona\n• Harbiy hujjat (erkaklar uchun)\n• Tibbiy ko'rik ma'lumotnomasi (lavozimga qarab)\n\n⚠️ Ro'yxatni kompaniyangizga moslang.",
+          "kw": ["ishga qabul", "qanday hujjat", "hujjatlar ro'yxati", "ishga kirish", "qabul qilish uchun", "hujjat kerak"]
+        },
+        {
+          "q": "Hujjatlarni qayerga va qachon topshiraman?",
+          "a": "Hujjatlar HR bo'limiga topshiriladi: [manzil, xona raqami]. Qabul vaqti: dushanba–juma, [9:00–17:00]. Hujjatlarni elektron yuborish: [hr@kompaniya.uz].",
+          "kw": ["qayerga topshir", "hujjat topshir", "hr bo'limi qayerda", "qabul vaqti", "manzil"]
+        },
+        {
+          "q": "Shaxsiy ma'lumotlarim o'zgarsa (ism, manzil, telefon) nima qilaman?",
+          "a": "O'zgarish haqida HR bo'limiga ariza va tasdiqlovchi hujjat nusxasini (pasport, nikoh guvohnomasi va h.k.) topshiring. Muddat: o'zgarishdan keyin [5] ish kuni ichida.",
+          "kw": ["familiya o'zgar", "manzil o'zgar", "telefon o'zgar", "pasport almashtir", "ma'lumot o'zgar", "nikoh"]
+        }
+      ]
+    },
+    {
+      "title": "🕘 Ish tartibi",
+      "items": [
+        {
+          "q": "Ish vaqti qanday?",
+          "a": "Ish vaqti: dushanba–juma, [9:00–18:00], tushlik [13:00–14:00]. Dam olish kunlari: shanba, yakshanba, bayram kunlari.",
+          "kw": ["ish vaqti", "ish soati", "ish tartibi", "tushlik", "ish boshlanadi", "ish jadvali"]
+        },
+        {
+          "q": "Kasal bo'lib qolsam nima qilaman?",
+          "a": "Rahbaringiz va HR ga shu kuni xabar bering. Tuzalgach, kasallik varaqasini (yoki shifokor ma'lumotnomasini) HR ga topshiring. To'lov qonunchilik bo'yicha amalga oshiriladi.",
+          "kw": ["kasal", "kasallik", "betob", "bolnichniy", "shifokor", "kasallik varaqasi"]
+        }
+      ]
+    }
+  ],
+  "templates": [
+    {
+      "id": "leave_request",
+      "title": "📝 Ta'til arizasi",
+      "note": "[ ] ichidagi joylarni to'ldiring.",
+      "text": "[Kompaniya nomi] rahbari\n[F.I.Sh.]ga\n[Lavozim, bo'lim] [F.I.Sh.]dan\n\nARIZA\n\nMeni [YYYY] yil uchun yillik mehnat ta'tilidan [DD.MM.YYYY] dan [DD.MM.YYYY] gacha, jami [__] kalendar kun muddatga chiqarishingizni so'rayman.\n\nSana: [DD.MM.YYYY]\nImzo: ____________"
+    },
+    {
+      "id": "unpaid_leave",
+      "title": "📝 Ish haqi saqlanmaydigan ta'til arizasi",
+      "note": "Sababini qisqacha yozing.",
+      "text": "[Kompaniya nomi] rahbari\n[F.I.Sh.]ga\n[Lavozim, bo'lim] [F.I.Sh.]dan\n\nARIZA\n\nOilaviy/shaxsiy sabablarga ko'ra [sabab] meni [DD.MM.YYYY] dan [DD.MM.YYYY] gacha ish haqi saqlanmagan holda ta'tilga chiqarishingizni so'rayman.\n\nSana: [DD.MM.YYYY]\nImzo: ____________"
+    },
+    {
+      "id": "certificate_request",
+      "title": "📝 Ish joyidan ma'lumotnoma so'rash arizasi",
+      "note": "Ma'lumotnoma qayerga kerakligini ko'rsating.",
+      "text": "[Kompaniya nomi] rahbari\n[F.I.Sh.]ga\n[Lavozim, bo'lim] [F.I.Sh.]dan\n\nARIZA\n\nMenga [bank/elchixona/boshqa tashkilot] uchun ish joyidan va ish haqi miqdori to'g'risida ma'lumotnoma berishingizni so'rayman.\n\nSana: [DD.MM.YYYY]\nImzo: ____________"
+    },
+    {
+      "id": "resignation",
+      "title": "📝 Ishdan bo'shash arizasi",
+      "note": "Ogohlantirish muddatini ichki qoidalardan tekshiring.",
+      "text": "[Kompaniya nomi] rahbari\n[F.I.Sh.]ga\n[Lavozim, bo'lim] [F.I.Sh.]dan\n\nARIZA\n\nMeni o'z xohishimga ko'ra [DD.MM.YYYY] dan boshlab egallab turgan lavozimimdan ozod qilishingizni so'rayman.\n\nSana: [DD.MM.YYYY]\nImzo: ____________"
+    }
+  ],
+  "contacts": "☎️ HR bo'limi bilan bog'lanish\n\n• Telefon: [+998 XX XXX XX XX]\n• Email: [hr@kompaniya.uz]\n• Manzil: [bino, xona]\n• Ish vaqti: dushanba–juma, [9:00–18:00]\n\nBotga javob topilmagan savolingizni oddiy matn ko'rinishida yozing, u HR xodimiga yuboriladi."
+}

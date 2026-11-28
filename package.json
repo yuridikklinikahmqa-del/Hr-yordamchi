@@ -1,0 +1,7 @@
+{
+  "name": "hr-yordamchi",
+  "version": "1.0.0",
+  "description": "Xodimlar uchun HR chat bot veb-sayti (UZ/RU)",
+  "scripts": { "start": "npx serve ." },
+  "license": "MIT"
+}
